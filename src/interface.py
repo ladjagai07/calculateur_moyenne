@@ -10,6 +10,7 @@ from . import stockage
 from .calcul import mention, moyenne_generale, moyenne_matiere
 from .models import Matiere
 
+
 logger = logging.getLogger(__name__)
 
 
